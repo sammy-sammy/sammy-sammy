@@ -1,6 +1,7 @@
 # Hi, I'm Sam 👋  
 
 🎓 Graduate **Computer Science Student** from the **University of Nottingham**.
+
 💻 Aspiring **Software Engineer / DevOps / Network Engineer** with experience in compilers, computer vision, AR, and distributed systems.  
 
 ---
@@ -28,7 +29,7 @@ Here are some of my academic and personal projects — check the repos for full 
 
 ## 🌐 Connect With Me
 - 📧 Email: [samhodge60@gmail.com](mailto:samhodge60@gmail.com)  
-- 💼 LinkedIn: [linkedin.com/in/samhodge](https://www.linkedin.com/in/sam-benn-941544260/)  
-- 🌍 Portfolio: [sammy-sammy.github.io](https://sammy-sammy.github.io)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/sam-benn-941544260/)  
+- 🌍 [Portfolio](https://sammy-sammy.github.io)  
 
 ---
