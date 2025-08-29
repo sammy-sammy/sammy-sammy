@@ -7,27 +7,22 @@
 
 ## 🔧 Tech & Tools
 <!-- Badges are optional but make it scannable -->
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?logo=c-sharp&logoColor=white)
-![Haskell](https://img.shields.io/badge/-Haskell-5D4F85?logo=haskell&logoColor=white)
-![Unity](https://img.shields.io/badge/-Unity-000000?logo=unity&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=c,cs,cpp,css,discord,eclipse,figma,github,gitlab,gradle,haskell,java,js,kali,linux,matlab,npm,php,powershell,py,vscode,visualstudio,vue,windows)](https://skillicons.dev)
 
 ---
 
 ## 📂 Featured Projects
 Here are some of my academic and personal projects — check the repos for full details 👇  
 
-- **🌸 CNN Image Segmentation** – Custom CNN + existing models on Oxford Flowers dataset (MATLAB).  
-- **📝 MiniTriangle Compiler** – Haskell-based compiler project.  
-- **🧚 Fairy Tale Walk AR** – Marker-based AR experience built with A-Frame + AR.js.  
-- **📡 Delay-Tolerant Networking Simulator** – Performance analysis of DTN routing protocols in Helsinki map (ONE Simulator).  
-- ** Smart Receipt Budgeting Application for Capital One** - Group Project application to automatically categorise receipts.
-- ** OpenGL Graphics Scene** - C++ and GLSL project including OBJ and MTL parsers.
-- ** AESGCM Implementation** - Implementation of the AES-GCM cryptographic protocol in Java.
-- ** GeoTracking Mobile Application** - Movement tracking app in Java using Android Studio.
-- ** C++ Tower Defence Games** -- Tower Defence Games in C++ with text-file user generated maps. 
+- **CNN Image Segmentation** – Custom CNN + existing models on Oxford Flowers dataset (MATLAB).  
+- **MiniTriangle Compiler** – Haskell-based compiler project.  
+- **Fairy Tale Walk AR** – Marker-based AR experience built with A-Frame + AR.js.  
+- **Delay-Tolerant Networking Simulator** – Performance analysis of DTN routing protocols in Helsinki map (ONE Simulator).  
+- **Smart Receipt Budgeting Application for Capital One** - Group Project application to automatically categorise receipts.
+- **OpenGL Graphics Scene** - C++ and GLSL project including OBJ and MTL parsers.
+- **AESGCM Implementation** - Implementation of the AES-GCM cryptographic protocol in Java.
+- **GeoTracking Mobile Application** - Movement tracking app in Java using Android Studio.
+- **C++ Tower Defence Games** -- Tower Defence Games in C++ with text-file user generated maps. 
 
 ---
 
